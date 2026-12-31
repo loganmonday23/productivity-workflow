@@ -39,6 +39,7 @@ This project explores how far native, semantic HTML can go on its own. Instead o
 1. Clone or downloard this repository:
 ```bash
 git clone [https://github.com/loganmonday23/productivity-workflow.git](https://github.com/loganmonday23/productivity-workflow.git)
+```
 
 2. Open `index.html` in any modern web browser (Chrome, Firefox, Edge, Safari). No build tools, server, or dependencies required.
 
