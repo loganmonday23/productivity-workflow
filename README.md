@@ -35,3 +35,20 @@ This project explores how far native, semantic HTML can go on its own. Instead o
 ---
 
 ## How to Run Locally
+
+1. Clone or downloard this repository:
+```bash
+git clone [https://github.com/loganmonday23/productivity-workflow.git](https://github.com/loganmonday23/productivity-workflow.git)
+
+2. Open `index.html` in any modern web browser (Chrome, Firefox, Edge, Safari). No build tools, server, or dependencies required.
+
+## Accessibility & Semantic Highlights
+- Logical heading hierarchy (`<h1>` once for the document title, `<h2>` for chapters, `<h3>` for subsections).
+- Explicit `scope="col"` and `scope="row"` attributes on table headers for screen-reader navigation.
+- `<label for="...">` associations on checkboxes, `<progress>`, and `<meter>` elements.
+- Valid HTML entities (`&amp;`, `&ndash;`, `$mdash;`) and fallback text inside progress and meter tags.
+
+## License
+This project is open source and available for personal and educational use. Feel free to fork it and customize the workflows to fit your own schedule.
+
+Just swap in your GitHub username and repository name in the `git clone` command before pushing. If you'd also like a short (under-350-character) GitHub **About** description and suggested repository topics/tags, just let me know!
